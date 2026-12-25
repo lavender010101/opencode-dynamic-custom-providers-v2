@@ -38,7 +38,7 @@ git clone https://github.com/lavender010101/opencode-dynamic-custom-providers-v2
 
 ```jsonc
 {
-  "plugins": ["file:///absolute/path/to/opencode-dynamic-custom-providers-v2"]
+  "plugins": ["file:///absolute/path/to/opencode-dynamic-custom-providers-v2/dist/v2"]
 }
 ```
 
